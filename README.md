@@ -24,6 +24,6 @@
 
 #### 📫 Let's Connect
 - **GitHub:** [@elnewahyeslam-lang](https://github.com/elnewahyeslam-lang)
-- **LinkedIn:** [Eslam Elnewahy](https://eg.linkedin.com/in/eslam-elnewahy-0ab6954)
+- **LinkedIn:** [Eslam Elnewahy](https://eg.linkedin.com/in/eslam-elnewahy-0ab695418)
 - **Email:** elnewahyeslam@gmail.com
 - 
